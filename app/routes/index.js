@@ -83,3 +83,4 @@ const index = (app, db) => {
 };
 
 module.exports = index;
+// retrigger scan with secrets now configured
